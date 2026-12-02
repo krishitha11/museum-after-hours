@@ -2,7 +2,7 @@
 
 A fast, flashlight-stealth game. Exhibits disappear when they leave your beam and silently jump to new plinths in the dark.
 
-## Play
+## Play. https://krishitha11.github.io/museum-after-hours/
 
 Open `index.html` in a modern browser. No build step or dependencies are required.
 
